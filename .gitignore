@@ -1,0 +1,7 @@
+.terraform/
+*.tfstate*
+tfplan
+*.zip
+out.json
+.venv/
+__pycache__/
